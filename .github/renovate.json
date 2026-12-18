@@ -16,22 +16,6 @@
     "gomodTidy",
     "gomodUpdateImportPaths"
   ],
-  "customManagers": [
-    {
-      "customType": "regex",
-      "fileMatch": [
-        "(^|/)Makefile$",
-        "\\.mk$",
-        "\\.(sh|bash)$",
-        "(^|/)Dockerfile$",
-        "\\.env(?:\\..*)?$",
-        "(^|/)justfile$"
-      ],
-      "matchStrings": [
-        "#\\s*renovate:\\s*datasource=(?<datasource>\\S+)\\s+depName=(?<depName>\\S+)(?:\\s+versioning=(?<versioning>\\S+))?\\s*(?:\\r?\\n)+\\s*(?:(?:ARG|ENV|export)\\s+)?(?<varName>[A-Za-z_][A-Za-z0-9_]*)\\s*[:?]?=\\s*[\"']?(?<currentValue>v?[^\"'\\s]+)[\"']?"
-      ]
-    }
-  ],
   "packageRules": [
     {
       "matchPackageNames": ["/.*/"],
